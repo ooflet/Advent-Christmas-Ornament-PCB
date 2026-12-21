@@ -3754,7 +3754,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4bfb3475-fa32-475f-818e-c698358b0c19")
 		(property "Reference" "#PWR04"
 			(at 127 81.28 0)
@@ -3767,14 +3766,15 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 127 72.39 0)
+		(property "Value" "+5V"
+			(at 128.524 75.692 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
