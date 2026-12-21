@@ -10,7 +10,7 @@
 This is a 555 LED Chaser that flashes 10 LEDs in a sequence, in the shape of a neat Christmas tree suitable to hang on a Christmas tree (how meta!!). It uses a TI CD4017BE IC to drive the LEDs and is fully made in KiCAD.
 
 # Schematic View
-<img width="493" height="752" alt="image" src="https://github.com/user-attachments/assets/99ed4780-bab2-4543-9bff-228eec780adb" />
+<img width="939" height="843" alt="image" src="https://github.com/user-attachments/assets/5e97d9a5-b596-4f36-94b2-b1150a1b855d" />
 
 # Bill of Materials
 | Ref | Qty | Value | Part / Description | Footprint |
